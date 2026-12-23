@@ -15,9 +15,9 @@ variable "common_tags" {
 }
 
 variable "zone_id" {
-    default = "Z1GM3OXH4ZMFQ8"
+    default = "Z01792923F6X69VDN8GBL"
 }
 
 variable "domain_name" {
-    default = "prakashreddy.info"
+    default = "kisanseva.shop"
 }
